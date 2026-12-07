@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+dist/
+build/
+
+# Generated traces (the demo writes traces/overnight.jsonl); the
+# committed examples under examples/ are hand-picked and stay tracked.
+traces/*.jsonl
+!traces/.gitkeep
